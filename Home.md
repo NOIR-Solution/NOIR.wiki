@@ -14,7 +14,7 @@ Welcome to the NOIR Wiki — auto-synced from the [`docs/`](https://github.com/N
 | Learn frontend patterns | [Frontend Overview](frontend/README) |
 | See the API | [API Index](API_INDEX) |
 | View architecture diagrams | [Diagrams](architecture/diagrams) |
-| See the product roadmap | [Roadmap](roadmap/README) |
+| See the product roadmap | [Roadmap](roadmap) |
 
 ## About
 
